@@ -1,0 +1,6 @@
+{
+  "name": "iQOO Predictive OS",
+  "description": "Predictive intelligence architecture and interactive telemetry simulator for iQOO smartphones.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
